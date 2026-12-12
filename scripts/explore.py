@@ -1,7 +1,8 @@
 import pandas as pd
+from load_data import load_data
 
 def data_summary():
-    df = pd.read_csv("data/kinases.csv")
+    df = load_data()
     table_size = df.shape
     table_types = df.dtypes
     columns_names = df.head(0)
