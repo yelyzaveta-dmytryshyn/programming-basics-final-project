@@ -1,0 +1,43 @@
+0
+"table_size:
+(50, 5)
+table_types:
+name                 str
+protein_family       str
+molecular_mass     int64
+sequence_length    int64
+active_sites       int64
+dtype: object
+Empty DataFrame
+Columns: [name, protein_family, molecular_mass, sequence_length, active_sites]
+Index: []
+missing_values:
+name               0
+protein_family     0
+molecular_mass     0
+sequence_length    0
+active_sites       0
+dtype: int64
+families:
+<StringArray>
+[                   'Belongs to the protein kinase superfamily. STE Ser/Thr protein kinase family. STE20 subfamily',
+ 'Belongs to the protein kinase superfamily. STE Ser/Thr protein kinase family. MAP kinase kinase kinase subfamily',
+                                                                           'Belongs to the guanylate kinase family',
+                                                                                    'Belongs to the DCK/DGK family',
+                                                                          'Belongs to the pyridoxine kinase family',
+                                                                         'Belongs to the thymidylate kinase family',
+              'Belongs to the protein kinase superfamily. CAMK Ser/Thr protein kinase family. DAP kinase subfamily',
+                                         'Belongs to the protein kinase superfamily. Ser/Thr protein kinase family',
+                                                                                                     'Unclassified',
+                                                 'Belongs to the adenylate kinase family. UMP-CMP kinase subfamily',
+               'Belongs to the protein kinase superfamily. CMGC Ser/Thr protein kinase family. CDC2/CDKX subfamily',
+                                                 'Belongs to the eukaryotic-type N-acetylglucosamine kinase family',
+        'Belongs to the protein kinase superfamily. STE Ser/Thr protein kinase family. MAP kinase kinase subfamily',
+                                                           'Belongs to the eukaryotic diacylglycerol kinase family',
+                    'Belongs to the protein kinase superfamily. CAMK Ser/Thr protein kinase family. SNF1 subfamily',
+                                                                'Belongs to the choline/ethanolamine kinase family',
+                              'Belongs to the protein kinase superfamily. Tyr protein kinase family. CSK subfamily',
+                     'Belongs to the protein kinase superfamily. Tyr protein kinase family. BRK/PTK6/SIK subfamily',
+                      'Belongs to the protein kinase superfamily. Alpha-type protein kinase family. ALPK subfamily',
+                      'Belongs to the protein kinase superfamily. AGC Ser/Thr protein kinase family. PKC subfamily']
+Length: 20, dtype: str"
