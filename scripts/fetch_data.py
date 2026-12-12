@@ -8,7 +8,7 @@ params = {
     "query": "(protein_name:kinase) AND (taxonomy_id:9606) AND (reviewed:true)",
     "fields": "accession,protein_name,protein_families,mass,length,ft_act_site",
     "format": "json",
-    "size": 50
+    "size": 100
 }
 
 r = requests.get(url, params=params) #params instead of long URL to make structured
@@ -21,11 +21,13 @@ rows = []
 for protein in kinases_raw:
     name = protein.get("proteinDescription", {}).get("recommendedName", {}).get("fullName", {}).get("value", "Unknown")
     families = [c["texts"][0]["value"] for c in protein.get("comments", []) if c.get("commentType") == "SIMILARITY"]
+    raw_family = families[0] if families else "Unclassified"
+    short_family = raw_family.split(".")[-1].strip().removeprefix("Belongs to the ")
     active_sites = [f for f in protein.get("features", []) if f.get("type") == "Active site"]
 
     rows.append({
         "name": name,
-        "protein_family": families[0] if families else "Unclassified",
+        "protein_family": short_family,
         "molecular_mass": protein["sequence"]["molWeight"],
         "sequence_length": protein["sequence"]["length"],
         "active_sites": len(active_sites)

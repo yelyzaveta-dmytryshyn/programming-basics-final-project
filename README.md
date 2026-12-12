@@ -9,3 +9,6 @@ The columns are
 3. molecular mass of the protein in Da;
 4. sequance length -- how many amino acids 1 protein consist of;
 5. how many active sites it has.
+
+The questions
+Please, find the answers to all 7 questions in answers.md, as the text was too large.

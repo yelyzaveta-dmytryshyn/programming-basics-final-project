@@ -1,51 +1,101 @@
 name,protein_family,molecular_mass,sequence_length,active_sites
-Mitogen-activated protein kinase kinase kinase kinase 1,Belongs to the protein kinase superfamily. STE Ser/Thr protein kinase family. STE20 subfamily,91296,833,1
-Mitogen-activated protein kinase kinase kinase kinase 3,Belongs to the protein kinase superfamily. STE Ser/Thr protein kinase family. STE20 subfamily,101316,894,1
-Mitogen-activated protein kinase kinase kinase kinase 4,Belongs to the protein kinase superfamily. STE Ser/Thr protein kinase family. STE20 subfamily,142101,1239,1
-Misshapen-like kinase 1,Belongs to the protein kinase superfamily. STE Ser/Thr protein kinase family. STE20 subfamily,149822,1332,1
-Mitogen-activated protein kinase kinase kinase kinase 5,Belongs to the protein kinase superfamily. STE Ser/Thr protein kinase family. STE20 subfamily,95054,846,1
-Mitogen-activated protein kinase kinase kinase 21,Belongs to the protein kinase superfamily. STE Ser/Thr protein kinase family. MAP kinase kinase kinase subfamily,113957,1036,1
-Mitogen-activated protein kinase kinase kinase kinase 2,Belongs to the protein kinase superfamily. STE Ser/Thr protein kinase family. STE20 subfamily,91556,820,1
-Mitogen-activated protein kinase kinase kinase 3,Belongs to the protein kinase superfamily. STE Ser/Thr protein kinase family. MAP kinase kinase kinase subfamily,70898,626,1
-Guanylate kinase,Belongs to the guanylate kinase family,21726,197,3
-Mitogen-activated protein kinase kinase kinase 4,Belongs to the protein kinase superfamily. STE Ser/Thr protein kinase family. MAP kinase kinase kinase subfamily,181685,1608,1
-Mitogen-activated protein kinase kinase kinase 1,Belongs to the protein kinase superfamily. STE Ser/Thr protein kinase family. MAP kinase kinase kinase subfamily,164470,1512,1
-Deoxycytidine kinase,Belongs to the DCK/DGK family,30519,260,1
-Mitogen-activated protein kinase kinase kinase 2,Belongs to the protein kinase superfamily. STE Ser/Thr protein kinase family. MAP kinase kinase kinase subfamily,69741,619,1
-Mitogen-activated protein kinase kinase kinase 10,Belongs to the protein kinase superfamily. STE Ser/Thr protein kinase family. MAP kinase kinase kinase subfamily,103694,954,1
-Pyridoxal kinase,Belongs to the pyridoxine kinase family,35102,312,1
-Thymidylate kinase,Belongs to the thymidylate kinase family,23819,212,0
-Mitogen-activated protein kinase kinase kinase 9,Belongs to the protein kinase superfamily. STE Ser/Thr protein kinase family. MAP kinase kinase kinase subfamily,121895,1104,1
-Mitogen-activated protein kinase kinase kinase 13,Belongs to the protein kinase superfamily. STE Ser/Thr protein kinase family. MAP kinase kinase kinase subfamily,108296,966,1
-Mitogen-activated protein kinase kinase kinase 15,Belongs to the protein kinase superfamily. STE Ser/Thr protein kinase family. MAP kinase kinase kinase subfamily,147437,1313,1
-Mitogen-activated protein kinase kinase kinase 6,Belongs to the protein kinase superfamily. STE Ser/Thr protein kinase family. MAP kinase kinase kinase subfamily,142596,1288,1
-Mitogen-activated protein kinase kinase kinase 5,Belongs to the protein kinase superfamily. STE Ser/Thr protein kinase family. MAP kinase kinase kinase subfamily,154537,1374,1
-Death-associated protein kinase 3,Belongs to the protein kinase superfamily. CAMK Ser/Thr protein kinase family. DAP kinase subfamily,52536,454,1
-Calcium/calmodulin-dependent protein kinase kinase 1,Belongs to the protein kinase superfamily. Ser/Thr protein kinase family,55735,505,1
+Mitogen-activated protein kinase kinase kinase kinase 1,STE20 subfamily,91296,833,1
+Mitogen-activated protein kinase kinase kinase kinase 3,STE20 subfamily,101316,894,1
+Mitogen-activated protein kinase kinase kinase kinase 4,STE20 subfamily,142101,1239,1
+Misshapen-like kinase 1,STE20 subfamily,149822,1332,1
+Mitogen-activated protein kinase kinase kinase kinase 5,STE20 subfamily,95054,846,1
+Mitogen-activated protein kinase kinase kinase 21,MAP kinase kinase kinase subfamily,113957,1036,1
+Mitogen-activated protein kinase kinase kinase kinase 2,STE20 subfamily,91556,820,1
+Mitogen-activated protein kinase kinase kinase 3,MAP kinase kinase kinase subfamily,70898,626,1
+Guanylate kinase,guanylate kinase family,21726,197,3
+Mitogen-activated protein kinase kinase kinase 4,MAP kinase kinase kinase subfamily,181685,1608,1
+Mitogen-activated protein kinase kinase kinase 1,MAP kinase kinase kinase subfamily,164470,1512,1
+Deoxycytidine kinase,DCK/DGK family,30519,260,1
+Mitogen-activated protein kinase kinase kinase 2,MAP kinase kinase kinase subfamily,69741,619,1
+Mitogen-activated protein kinase kinase kinase 10,MAP kinase kinase kinase subfamily,103694,954,1
+Pyridoxal kinase,pyridoxine kinase family,35102,312,1
+Thymidylate kinase,thymidylate kinase family,23819,212,0
+Mitogen-activated protein kinase kinase kinase 9,MAP kinase kinase kinase subfamily,121895,1104,1
+Mitogen-activated protein kinase kinase kinase 13,MAP kinase kinase kinase subfamily,108296,966,1
+Mitogen-activated protein kinase kinase kinase 15,MAP kinase kinase kinase subfamily,147437,1313,1
+Mitogen-activated protein kinase kinase kinase 6,MAP kinase kinase kinase subfamily,142596,1288,1
+Mitogen-activated protein kinase kinase kinase 5,MAP kinase kinase kinase subfamily,154537,1374,1
+Death-associated protein kinase 3,DAP kinase subfamily,52536,454,1
+Calcium/calmodulin-dependent protein kinase kinase 1,Ser/Thr protein kinase family,55735,505,1
 Ceramide kinase,Unclassified,59977,537,1
-Mitogen-activated protein kinase kinase kinase 12,Belongs to the protein kinase superfamily. STE Ser/Thr protein kinase family. MAP kinase kinase kinase subfamily,93219,859,1
-UMP-CMP kinase,Belongs to the adenylate kinase family. UMP-CMP kinase subfamily,22222,196,0
-Cyclin-dependent kinase 20,Belongs to the protein kinase superfamily. CMGC Ser/Thr protein kinase family. CDC2/CDKX subfamily,38695,346,1
-Mitogen-activated protein kinase kinase kinase 19,Belongs to the protein kinase superfamily. STE Ser/Thr protein kinase family. STE20 subfamily,150537,1328,1
-N-acetyl-D-glucosamine kinase,Belongs to the eukaryotic-type N-acetylglucosamine kinase family,37376,344,0
-Dual specificity mitogen-activated protein kinase kinase 4,Belongs to the protein kinase superfamily. STE Ser/Thr protein kinase family. MAP kinase kinase subfamily,44288,399,1
-Mitogen-activated protein kinase kinase kinase 14,Belongs to the protein kinase superfamily. STE Ser/Thr protein kinase family. MAP kinase kinase kinase subfamily,104042,947,1
-Dual specificity mitogen-activated protein kinase kinase 7,Belongs to the protein kinase superfamily. STE Ser/Thr protein kinase family. MAP kinase kinase subfamily,47485,419,1
-Mitogen-activated protein kinase kinase kinase 11,Belongs to the protein kinase superfamily. STE Ser/Thr protein kinase family. MAP kinase kinase kinase subfamily,92688,847,1
-Dual specificity mitogen-activated protein kinase kinase 3,Belongs to the protein kinase superfamily. STE Ser/Thr protein kinase family. MAP kinase kinase subfamily,39318,347,1
-Dual specificity mitogen-activated protein kinase kinase 6,Belongs to the protein kinase superfamily. STE Ser/Thr protein kinase family. MAP kinase kinase subfamily,37492,334,1
-Calcium/calmodulin-dependent protein kinase kinase 2,Belongs to the protein kinase superfamily. Ser/Thr protein kinase family,64746,588,1
-Mitogen-activated protein kinase kinase kinase 7,Belongs to the protein kinase superfamily. STE Ser/Thr protein kinase family. MAP kinase kinase kinase subfamily,67196,606,1
-Diacylglycerol kinase delta,Belongs to the eukaryotic diacylglycerol kinase family,134525,1214,0
-Diacylglycerol kinase kappa,Belongs to the eukaryotic diacylglycerol kinase family,141829,1271,0
-Diacylglycerol kinase beta,Belongs to the eukaryotic diacylglycerol kinase family,90595,804,0
-Maternal embryonic leucine zipper kinase,Belongs to the protein kinase superfamily. CAMK Ser/Thr protein kinase family. SNF1 subfamily,74642,651,1
-"Deoxyguanosine kinase, mitochondrial",Belongs to the DCK/DGK family,32056,277,1
-Choline/ethanolamine kinase,Belongs to the choline/ethanolamine kinase family,45271,395,0
-Tyrosine-protein kinase CSK,Belongs to the protein kinase superfamily. Tyr protein kinase family. CSK subfamily,50704,450,1
-Diacylglycerol kinase gamma,Belongs to the eukaryotic diacylglycerol kinase family,89124,791,0
-Protein-tyrosine kinase 6,Belongs to the protein kinase superfamily. Tyr protein kinase family. BRK/PTK6/SIK subfamily,51834,451,1
-Alpha-protein kinase 1,Belongs to the protein kinase superfamily. Alpha-type protein kinase family. ALPK subfamily,138861,1244,0
-Dual specificity mitogen-activated protein kinase kinase 2,Belongs to the protein kinase superfamily. STE Ser/Thr protein kinase family. MAP kinase kinase subfamily,44424,400,1
-Diacylglycerol kinase alpha,Belongs to the eukaryotic diacylglycerol kinase family,82630,735,0
-Serine/threonine-protein kinase N3,Belongs to the protein kinase superfamily. AGC Ser/Thr protein kinase family. PKC subfamily,99421,889,1
+Mitogen-activated protein kinase kinase kinase 12,MAP kinase kinase kinase subfamily,93219,859,1
+UMP-CMP kinase,UMP-CMP kinase subfamily,22222,196,0
+Cyclin-dependent kinase 20,CDC2/CDKX subfamily,38695,346,1
+Mitogen-activated protein kinase kinase kinase 19,STE20 subfamily,150537,1328,1
+N-acetyl-D-glucosamine kinase,eukaryotic-type N-acetylglucosamine kinase family,37376,344,0
+Dual specificity mitogen-activated protein kinase kinase 4,MAP kinase kinase subfamily,44288,399,1
+Mitogen-activated protein kinase kinase kinase 14,MAP kinase kinase kinase subfamily,104042,947,1
+Dual specificity mitogen-activated protein kinase kinase 7,MAP kinase kinase subfamily,47485,419,1
+Mitogen-activated protein kinase kinase kinase 11,MAP kinase kinase kinase subfamily,92688,847,1
+Dual specificity mitogen-activated protein kinase kinase 3,MAP kinase kinase subfamily,39318,347,1
+Dual specificity mitogen-activated protein kinase kinase 6,MAP kinase kinase subfamily,37492,334,1
+Calcium/calmodulin-dependent protein kinase kinase 2,Ser/Thr protein kinase family,64746,588,1
+Mitogen-activated protein kinase kinase kinase 7,MAP kinase kinase kinase subfamily,67196,606,1
+Diacylglycerol kinase delta,eukaryotic diacylglycerol kinase family,134525,1214,0
+Diacylglycerol kinase kappa,eukaryotic diacylglycerol kinase family,141829,1271,0
+Diacylglycerol kinase beta,eukaryotic diacylglycerol kinase family,90595,804,0
+Maternal embryonic leucine zipper kinase,SNF1 subfamily,74642,651,1
+"Deoxyguanosine kinase, mitochondrial",DCK/DGK family,32056,277,1
+Choline/ethanolamine kinase,choline/ethanolamine kinase family,45271,395,0
+Tyrosine-protein kinase CSK,CSK subfamily,50704,450,1
+Diacylglycerol kinase gamma,eukaryotic diacylglycerol kinase family,89124,791,0
+Protein-tyrosine kinase 6,BRK/PTK6/SIK subfamily,51834,451,1
+Alpha-protein kinase 1,ALPK subfamily,138861,1244,0
+Dual specificity mitogen-activated protein kinase kinase 2,MAP kinase kinase subfamily,44424,400,1
+Diacylglycerol kinase alpha,eukaryotic diacylglycerol kinase family,82630,735,0
+Serine/threonine-protein kinase N3,PKC subfamily,99421,889,1
+NUAK family SNF1-like kinase 2,SNF1 subfamily,69612,628,1
+Dual specificity mitogen-activated protein kinase kinase 5,MAP kinase kinase subfamily,50112,448,1
+MAP kinase-interacting serine/threonine-protein kinase 1,CAMK Ser/Thr protein kinase family,51342,465,1
+Dual specificity mitogen-activated protein kinase kinase 1,MAP kinase kinase subfamily,43439,393,1
+Tyrosine-protein kinase FRK,SRC subfamily,58254,505,1
+Adenosine kinase,carbohydrate kinase PfkB family,40545,362,1
+Diacylglycerol kinase epsilon,eukaryotic diacylglycerol kinase family,63927,567,0
+MAP kinase-interacting serine/threonine-protein kinase 2,CAMK Ser/Thr protein kinase family,51875,465,1
+Tyrosine-protein kinase TXK,TEC subfamily,61258,527,1
+Diacylglycerol kinase zeta,eukaryotic diacylglycerol kinase family,103981,928,0
+Tyrosine-protein kinase BTK,TEC subfamily,76281,659,1
+Inositol hexakisphosphate kinase 3,inositol phosphokinase (IPK) family,46417,410,0
+Tyrosine-protein kinase receptor TYRO3,AXL/UFO subfamily,96905,890,1
+Diacylglycerol kinase eta,eukaryotic diacylglycerol kinase family,134866,1220,0
+Inositol hexakisphosphate kinase 1,inositol phosphokinase (IPK) family,50236,441,0
+Myotonin-protein kinase,DMPK subfamily,69385,629,1
+Serine/threonine-protein kinase N1,PKC subfamily,103932,942,1
+Serine/threonine-protein kinase SIK2,SNF1 subfamily,103915,926,1
+Megakaryocyte-associated tyrosine-protein kinase,CSK subfamily,56469,507,1
+Inactive tyrosine-protein kinase PEAK1,protein kinase superfamily,193106,1746,0
+NAD kinase,NAD kinase family,49228,446,0
+Mitogen-activated protein kinase kinase kinase 20,MAP kinase kinase kinase subfamily,91155,800,1
+Tyrosine-protein kinase ITK/TSK,TEC subfamily,71831,620,1
+Diacylglycerol kinase theta,eukaryotic diacylglycerol kinase family,101155,942,0
+Serine/threonine-protein kinase TNNI3K,MAP kinase kinase kinase subfamily,92851,835,1
+Wee1-like protein kinase 2,WEE1 subfamily,62925,567,1
+Cyclin-dependent kinase 2,CDC2/CDKX subfamily,33930,298,1
+cAMP-dependent protein kinase catalytic subunit PRKX,cAMP subfamily,40896,358,1
+Pyruvate kinase PKLR,pyruvate kinase family,61830,574,0
+Extracellular tyrosine-protein kinase PKDCC,protein kinase superfamily,54132,493,1
+Serine/threonine-protein kinase ICK,CDC2/CDKX subfamily,71427,632,1
+N-acetylgalactosamine kinase,GalK subfamily,50378,458,1
+Fas-activated serine/threonine kinase,FAST protein kinase family,61104,549,0
+Serine/threonine-protein kinase LMTK2,Tyr protein kinase family,164900,1503,1
+Phosphoglycerate kinase 2,phosphoglycerate kinase family,44796,417,0
+Wee1-like protein kinase,WEE1 subfamily,71597,646,1
+Serine/threonine-protein kinase 17B,DAP kinase subfamily,42344,372,1
+Serine/threonine-protein kinase 17A,DAP kinase subfamily,46558,414,1
+Phosphatidylinositol 4-kinase alpha,Type III PI4K subfamily,236830,2102,0
+Serine/threonine-protein kinase N2,PKC subfamily,112035,984,1
+Serine/threonine-protein kinase PLK3,CDC5/Polo subfamily,71629,646,1
+Serine/threonine-protein kinase 38,AGC Ser/Thr protein kinase family,54190,465,1
+Ankyrin repeat and protein kinase domain-containing protein 1,TKL Ser/Thr protein kinase family,84632,765,1
+5'-AMP-activated protein kinase catalytic subunit alpha-1,SNF1 subfamily,64009,559,1
+Serine/threonine-protein kinase SIK1,AMPK subfamily,84902,783,1
+Dual specificity tyrosine-phosphorylation-regulated kinase 1B,MNB/DYRK subfamily,69198,629,1
+Fructosamine-3-kinase,fructosamine kinase family,35171,309,1
+Protein O-mannose kinase,STKL subfamily,40050,350,0
+Serine/threonine-protein kinase RIO2,RIO-type Ser/Thr kinase family,63283,552,1
+Cyclin-dependent kinase 19,CDC2/CDKX subfamily,56802,502,1
