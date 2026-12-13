@@ -5,6 +5,7 @@ scripts = ["scripts/fetch_data.py", "scripts/load_data.py", "scripts/explore.py"
 questions_script = "scripts/questions.py"
 answers = "results/answers.txt"
 
+#Run the scripts and write output from questions.py into answers.txt
 with open(answers, "w") as f:
     for script in scripts:
         if script == questions_script:
