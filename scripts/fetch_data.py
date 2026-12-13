@@ -37,4 +37,4 @@ for protein in kinases_raw:
 
 df = pd.DataFrame(rows)
 df.to_csv("data/kinases.csv", index=False)
-print("Data successfully uploaded")
+print("Data successfully uploaded.")

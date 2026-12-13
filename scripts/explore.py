@@ -20,3 +20,4 @@ summary_stats = data_summary()
 summary = pd.DataFrame([summary_stats])
 summary.to_csv("results/summary_stats.csv", index=False)
 
+print("Summary statistics are ready!")

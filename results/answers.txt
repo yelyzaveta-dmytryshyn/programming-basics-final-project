@@ -1,10 +1,5 @@
-#Q1 What are the min, max, mean and median of kinases molecular masses and sequences lengths?
-#Q2 Which are the top 3 and bottom 3 kinases by molecular mass?
-#Q3 How many proteins per family, and the mean of a molecular mass per protein family?
-#Q4 How many proteins have more than one active site? What % of all proteins? 
-#Q5 Are two numeric columns related?
-#Q6 How many proteins have a molecular mass greater than 100 kDa?
-#Q7 How many families and which one is the largest?
+
+Q1 What are the min, max, mean and median of kinases molecular masses and sequences lengths?
 
 Molecular Mass Statistics:
 min      21726.0
@@ -19,6 +14,9 @@ max     2102.0
 mean     712.0
 50%      619.5
 Name: sequence_length, dtype: float64
+
+Q2 Which are the top 3 and bottom 3 kinases by molecular mass?
+
 Top 3 kinases by molecular mass:
                                                 name  molecular_mass
 88               Phosphatidylinositol 4-kinase alpha          236830
@@ -30,6 +28,9 @@ Bottom 3 kinases by molecular mass:
 8     Guanylate kinase           21726
 25      UMP-CMP kinase           22222
 15  Thymidylate kinase           23819
+
+Q3 How many proteins per family, and the mean of a molecular mass per protein family?
+
 Number of proteins per family:
 protein_family
 AGC Ser/Thr protein kinase family                     1
@@ -127,9 +128,21 @@ pyridoxine kinase family                              35102.0
 pyruvate kinase family                                61830.0
 thymidylate kinase family                             23819.0
 Name: molecular_mass, dtype: float64
+
+Q4 How many proteins have more than one active site? What % of all proteins? 
+
 Number of proteins with more than one active site: 1
 Percentage of proteins with more than one active site: 1.00%
+
+Q5 Are two numeric columns related?
+
 Correlation between molecular mass and sequence length: 0.999
+
+Q6 How many proteins have a molecular mass greater than 100 kDa?
+
 Number of proteins with molecular mass greater than 100 kDa: 26
+
+Q7 How many families and which one is the largest?
+
 Number of protein families: 45
 Largest protein family: MAP kinase kinase kinase subfamily

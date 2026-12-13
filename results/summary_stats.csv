@@ -1,6 +1,6 @@
 0
 "table_size:
-(50, 5)
+(100, 5)
 table_types:
 name                 str
 protein_family       str
@@ -20,24 +20,49 @@ active_sites       0
 dtype: int64
 families:
 <StringArray>
-[                   'Belongs to the protein kinase superfamily. STE Ser/Thr protein kinase family. STE20 subfamily',
- 'Belongs to the protein kinase superfamily. STE Ser/Thr protein kinase family. MAP kinase kinase kinase subfamily',
-                                                                           'Belongs to the guanylate kinase family',
-                                                                                    'Belongs to the DCK/DGK family',
-                                                                          'Belongs to the pyridoxine kinase family',
-                                                                         'Belongs to the thymidylate kinase family',
-              'Belongs to the protein kinase superfamily. CAMK Ser/Thr protein kinase family. DAP kinase subfamily',
-                                         'Belongs to the protein kinase superfamily. Ser/Thr protein kinase family',
-                                                                                                     'Unclassified',
-                                                 'Belongs to the adenylate kinase family. UMP-CMP kinase subfamily',
-               'Belongs to the protein kinase superfamily. CMGC Ser/Thr protein kinase family. CDC2/CDKX subfamily',
-                                                 'Belongs to the eukaryotic-type N-acetylglucosamine kinase family',
-        'Belongs to the protein kinase superfamily. STE Ser/Thr protein kinase family. MAP kinase kinase subfamily',
-                                                           'Belongs to the eukaryotic diacylglycerol kinase family',
-                    'Belongs to the protein kinase superfamily. CAMK Ser/Thr protein kinase family. SNF1 subfamily',
-                                                                'Belongs to the choline/ethanolamine kinase family',
-                              'Belongs to the protein kinase superfamily. Tyr protein kinase family. CSK subfamily',
-                     'Belongs to the protein kinase superfamily. Tyr protein kinase family. BRK/PTK6/SIK subfamily',
-                      'Belongs to the protein kinase superfamily. Alpha-type protein kinase family. ALPK subfamily',
-                      'Belongs to the protein kinase superfamily. AGC Ser/Thr protein kinase family. PKC subfamily']
-Length: 20, dtype: str"
+[                                  'STE20 subfamily',
+                'MAP kinase kinase kinase subfamily',
+                           'guanylate kinase family',
+                                    'DCK/DGK family',
+                          'pyridoxine kinase family',
+                         'thymidylate kinase family',
+                              'DAP kinase subfamily',
+                     'Ser/Thr protein kinase family',
+                                      'Unclassified',
+                          'UMP-CMP kinase subfamily',
+                               'CDC2/CDKX subfamily',
+ 'eukaryotic-type N-acetylglucosamine kinase family',
+                       'MAP kinase kinase subfamily',
+           'eukaryotic diacylglycerol kinase family',
+                                    'SNF1 subfamily',
+                'choline/ethanolamine kinase family',
+                                     'CSK subfamily',
+                            'BRK/PTK6/SIK subfamily',
+                                    'ALPK subfamily',
+                                     'PKC subfamily',
+                'CAMK Ser/Thr protein kinase family',
+                                     'SRC subfamily',
+                   'carbohydrate kinase PfkB family',
+                                     'TEC subfamily',
+               'inositol phosphokinase (IPK) family',
+                                 'AXL/UFO subfamily',
+                                    'DMPK subfamily',
+                        'protein kinase superfamily',
+                                 'NAD kinase family',
+                                    'WEE1 subfamily',
+                                    'cAMP subfamily',
+                            'pyruvate kinase family',
+                                    'GalK subfamily',
+                        'FAST protein kinase family',
+                         'Tyr protein kinase family',
+                    'phosphoglycerate kinase family',
+                           'Type III PI4K subfamily',
+                               'CDC5/Polo subfamily',
+                 'AGC Ser/Thr protein kinase family',
+                 'TKL Ser/Thr protein kinase family',
+                                    'AMPK subfamily',
+                                'MNB/DYRK subfamily',
+                        'fructosamine kinase family',
+                                    'STKL subfamily',
+                    'RIO-type Ser/Thr kinase family']
+Length: 45, dtype: str"
